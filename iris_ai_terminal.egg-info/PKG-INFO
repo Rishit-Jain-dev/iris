@@ -1,0 +1,37 @@
+Metadata-Version: 2.4
+Name: iris-ai-terminal
+Version: 0.1.0
+Summary: a cli ai agent
+Author-email: Rishit Jain <rishitjain22@gmail.com>
+License-Expression: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: textual
+Requires-Dist: openai
+Requires-Dist: python-dotenv
+Requires-Dist: Pillow
+Dynamic: license-file
+
+# Iris
+
+Iris is a terminal AI chat app with a glowing 3D gyroscope, Markdown chat,
+local image viewing, image generation, and public GitHub integration.
+
+## Install
+
+```powershell
+pip install iris-ai-terminal
+```
+
+Set your Hack Club AI key:
+
+```powershell
+$env:API_KEY="your-key"
+```
+
+Run Iris:
+
+```powershell
+iris
+```

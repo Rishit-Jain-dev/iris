@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: iris
+Version: 0.1.0
+Summary: a terminal cli ai agent
+Requires-Python: >=3.10
+Requires-Dist: textual
+Requires-Dist: openai
+Requires-Dist: python-dotenv
+Requires-Dist: Pillow
