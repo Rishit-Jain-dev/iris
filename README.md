@@ -2,7 +2,7 @@
 
 <h1><b>Iris</b></h1>
 
-  <b><i>An AI agent in a CLI terminal, made for Clanker, Hack Club.</i></b>
+  <b><i>An AI agent in a CLI terminal, made for Crossroads, Hack Club.</i></b>
 
 <img width="1907" height="992" alt="Screenshot 2026-12-22 113253" src="https://github.com/user-attachments/assets/bd0fac4c-0e68-4b9e-b1dd-fb1b32861d28" />
 
@@ -59,11 +59,19 @@ iris
 
 Just ask the ai!
 
+## AI use
+
+I used AI to help me with the orb thingy since the math needed was beyond me
+
+Other than that, AI mostly just helped me fix bugs (alot of bugs)
+
+And i used it to help me navigate terminals, and figure out how to publish stuff to pypy
+
 ## Credits
 
 <div align="center">
 
-Thanks to **Clanker, Hack Club**, for funding this project!
+Thanks to **Crossroads, Hack Club**, for funding this project!
 
 </div>
 
