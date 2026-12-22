@@ -1,9 +1,27 @@
-# Iris
+<div align="center">
 
-Iris is a terminal AI chat app with a glowing 3D gyroscope, Markdown chat,
-local image viewing, image generation, and public GitHub integration.
+<h1><b>Iris</b></h1>
 
-## Install
+  <b><i>An AI agent in a CLI terminal, made for Clanker, Hack Club.</i></b>
+
+<img width="1907" height="992" alt="Screenshot 2026-12-22 113253" src="https://github.com/user-attachments/assets/bd0fac4c-0e68-4b9e-b1dd-fb1b32861d28" />
+
+
+</div>
+
+---
+
+### Languages
+
+- .py
+- .env
+- .pyc
+- .spec
+- .gz
+
+---
+
+## Installation and use
 
 ```powershell
 pip install iris-ai-terminal
@@ -20,3 +38,37 @@ Run Iris:
 ```powershell
 iris
 ```
+
+---
+
+## Features
+
+- AI image generation and ASCII rendering using Nano Banana
+
+<img width="200" height="250" alt="Screenshot 2026-12-22 112856" src="https://github.com/user-attachments/assets/6c4dfe2d-e221-48dd-a704-d9f66763b355" />
+
+- AI chat using Qwen
+
+- Github repo reading and researching
+
+- Compplete customisation:
+
+  - move the sidebar anywhere
+  - change the colour of the orb
+  - reset to default
+
+Just ask the ai!
+
+## Credits
+
+<div align="center">
+
+Thanks to **Clanker, Hack Club**, for funding this project!
+
+</div>
+
+
+
+
+
+
