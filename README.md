@@ -67,6 +67,10 @@ Other than that, AI mostly just helped me fix bugs (alot of bugs)
 
 And i used it to help me navigate terminals, and figure out how to publish stuff to pypy
 
+That's mostly it but i also used it to debug a few scripts near the end (i copied and pasted the correction)
+
+And i used it a teeny bit when creating the initial prompt to make the ai sound less ai (ikr)
+
 ## Credits
 
 <div align="center">
